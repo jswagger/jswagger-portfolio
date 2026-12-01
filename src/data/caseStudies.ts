@@ -12,8 +12,9 @@ import enrollmentHeroImage from '../assets/EnrollmentHeroImage.jpg'
 import enrollmentArchitectureDiagram from '../assets/EnrollmentArchitectureDiagram.png'
 import enrollmentWorkflowDiagram from '../assets/EnrollmentWorkflowDiagram.webp'
 import codeQualityCardImage from '../assets/CodeQualityCardImage.jpg'
-import codeReviewWorkflowDiagram from '../assets/CodeReviewWorkflowDiagram.svg'
-import bugHunterReport from '../assets/BugHunterReport.webp'
+import swagScanOverview from '../assets/SwagScanOverview.png'
+import swagScanAgents from '../assets/SwagScanAgents.png'
+import swagScanLiveView from '../assets/SwagScanLiveView.png'
 import codeQualityHeroImage from '../assets/CodeQualityHeroImage.jpg'
 import geospatialCardImage from '../assets/GeospatialCardImage.jpg'
 import performanceOverhaulHeroImage from '../assets/PerformanceOverhaulHeroImage.jpg'
@@ -237,6 +238,92 @@ export const caseStudies: CaseStudyDetail[] = [
     ]
   },
   {
+    title: 'Swag Scan: AI Code Review Tool',
+    slug: 'swag-scan',
+    tagline: 'Improving logic quality before pull requests',
+    summary: 'Swag Scan is an AI code review tool that hunts bugs, enforces quality, and checks security before pull requests are opened.',
+    tags: ['Claude Code', 'Git', 'Automation'],
+    image: codeQualityCardImage,
+    cardIcon: 'shield-check',
+    cardSubtitle: '18 bugs caught before review',
+    heroImage: codeQualityHeroImage,
+    heroPhotoLocation: 'Castle Combe, England',
+    partnerLogo: 'github',
+    heroPosition: 'center 50%',
+    heroSubtitle: 'A pre-PR review tool that finds bugs, verifies security, and improves code quality.',
+    intro: [
+      'Swag Scan is an open-source, multi-agent code review tool built for Claude Code that examines changes before they become pull requests. Combining targeted scripts with specialized AI reviewers, it surfaces potential bugs, code quality issues, and security risks—helping developers move fast without overlooking what matters.',
+      'It is currently in beta, and I’m testing it on real projects as it grows. Its Bug Hunter skill began as Regression Inspector, the internal version that now runs on every ticket I work on our enterprise platform. Across my last 10 tickets, spanning 7 repositories, Regression Inspector scanned 339 changed files, surfaced 73 suspicious findings, and flagged 22 probable bugs, roughly two per ticket. Eighteen of those were confirmed as real bugs and fixed before a pull request was opened.',
+    ],
+    introLink: { label: 'View Repository', href: 'https://github.com/jswagger/swag-scan' },
+    stats: [
+      { value: 18, suffix: '', emphasis: '', label: 'Bugs caught before review' },
+      { value: 82, suffix: '%', emphasis: '', label: 'Of flagged bugs confirmed' },
+      { value: 339, suffix: '', emphasis: '', label: 'Files scanned' },
+      { value: 7, suffix: '', emphasis: '', label: 'Repositories' },
+    ],
+    statsCaption: 'Regression Inspector, last 10 tickets',
+    introImage: {
+      src: swagScanOverview,
+      wide: true,
+      fitMobile: true,
+      alt: 'Swag Scan overview: your branch diff goes to three specialist agents, the Analyst, Inspector and Security Guard, each with a tool belt. Bug Hunter, Code Sweeper and Security Auditor are available now, and other tools are on the roadmap. Everything comes back as one short report. Behind the scenes, scripts scan the diff with no model tokens, a small model triages each lead, a stronger model verifies what survives, and the developer gets fixes applied and hard calls laid out.',
+    },
+    sections: [
+      {
+        heading: 'The Challenge',
+        subtitle: 'More code. Less time to catch what goes wrong.',
+        paragraphs: [
+          'AI coding tools accelerate development, but faster implementation can make thorough review harder. Subtle bugs, overlooked edge cases, and security risks can slip through as changes accumulate. The challenge was to create a review process that keeps pace with AI-assisted development without adding unnecessary friction.'
+        ]
+      },
+      {
+        heading: 'The Approach',
+        subtitle: 'A specialized team, working together.',
+        paragraphs: [
+          'Instead of relying on a single reviewer, Swag Scan assigns distinct responsibilities to specialized agents: the Analyst hunts for bugs, the Inspector sweeps for quality issues, and the Security Guard examines potential vulnerabilities. Each brings a focused perspective to the same code changes.'
+        ],
+        images: [
+          {
+            src: swagScanAgents,
+            alt: 'Three agent cards. The Analyst, a thick-rimmed-glasses data person, asks: does it work, and did it break anything? The Inspector, an older worker in a hard hat, asks: was it built properly, with no loose ends? The Security Guard, in sunglasses and an earpiece, asks: is it safe to ship?',
+            zoomable: true,
+          },
+        ]
+      },
+      {
+        heading: 'The Strategy',
+        subtitle: 'Scripts first. AI with intention.',
+        paragraphs: [
+          'A structured pipeline employs quick, consistent scans to identify and prioritize review leads before involving AI. Specialized agents examine pertinent findings, while limited permissions, targeted context, and controlled corrections ensure that the process remains focused, efficient, and transparent.'
+        ]
+      },
+      {
+        heading: 'The Outcome',
+        subtitle: 'A review process built to keep pace.',
+        paragraphs: [
+          'Swag Scan brings review findings, agent activity, and progress into a cohesive workflow. Developers can follow the review as it unfolds, examine evidence and recommendations, and address potential issues before opening a pull request.'
+        ],
+        images: [
+          {
+            src: swagScanLiveView,
+            alt: 'Swag Scan live view mock-up for a feature/checkout-retry branch with 12 files changed. A five-step progress bar is on step 2, Scripts scan, with 7 of 12 files checked and 00:31 elapsed. The Analyst, Inspector and Security Guard cards each show a working status and what they are doing. Below, a crew log lists each update, newest first.',
+            caption: 'Illustrative live view with sample data.',
+            zoomable: true,
+          },
+        ],
+        imagesAfterParagraph: 0
+      },
+      {
+        heading: 'The Value',
+        subtitle: 'Confidence to move fast, without blindly trusting the code.',
+        paragraphs: [
+          'Swag Scan brings structure and depth to code review, combining automated analysis with specialized AI perspectives. By surfacing potential issues, relevant context, and actionable insights in one workflow, it helps developers make better-informed decisions and move forward with confidence.'
+        ]
+      }
+    ]
+  },
+  {
     title: 'Customer Enrollment Workflow',
     slug: 'enterprise-enrollment-process',
     tagline: 'Managing Legal Customer Licensing',
@@ -312,81 +399,6 @@ export const caseStudies: CaseStudyDetail[] = [
         subtitle: 'A lasting capability, not just another feature.',
         paragraphs: [
           'This project created a formal, trackable enrollment process where none existed, enabling effective data sharing under agreement. Ultimately, it established a durable enrollment state that supports numerous product capabilities—turning a critical business need into foundational infrastructure.'
-        ]
-      }
-    ]
-  },
-  {
-    title: 'Catching Bugs Before Review',
-    slug: 'code-quality-automation',
-    tagline: 'Improving logic quality before pull requests',
-    summary: 'Building AI-driven review skills that hunt bugs and enforce quality before pull requests are opened.',
-    tags: ['Claude Code', 'Git', 'Automation'],
-    image: codeQualityCardImage,
-    cardIcon: 'shield-check',
-    cardSubtitle: '18 bugs caught before review',
-    heroImage: codeQualityHeroImage,
-    heroPhotoLocation: 'Castle Combe, England',
-    partnerLogo: 'github',
-    heroPosition: 'center 50%',
-    heroSubtitle: 'Creating a repeatable system for finding bugs, verifying security, and improving code quality.',
-    intro:
-      'Regression Inspector, the internal version of Bug Hunter, now runs on every ticket I work on our enterprise platform. Across my last 10 tickets, spanning 7 repositories, it scanned 339 changed files, surfaced 73 suspicious findings, and flagged 22 probable bugs, roughly two per ticket, before a pull request was opened. Eighteen of those were confirmed as real bugs and fixed before a pull request was opened.',
-    introLink: { label: 'View Repository', href: 'https://github.com/jswagger/AI-Skills' },
-    stats: [
-      { value: 18, suffix: '', emphasis: '', label: 'Bugs caught before review' },
-      { value: 82, suffix: '%', emphasis: '', label: 'Of flagged bugs confirmed' },
-      { value: 339, suffix: '', emphasis: '', label: 'Files scanned' },
-      { value: 7, suffix: '', emphasis: '', label: 'Repositories' },
-    ],
-    statsCaption: 'Regression Inspector, last 10 tickets',
-    introImage: {
-      src: codeReviewWorkflowDiagram,
-      alt: 'Workflow diagram: a feature branch feeds a git merge-base diff, which fans out to three review skills. Bug Hunter gathers evidence, runs a two-pass review and writes a tiered report. Code Sweeper and Security Auditor scan patterns, run an agent review and write tiered reports. All three lead to the developer, who decides what to fix before opening a PR.',
-    },
-    sections: [
-      {
-        heading: 'The Challenge',
-        subtitle: 'Catching problems before peer review.',
-        paragraphs: [
-          "Most code issues come to light too late, whether it's a missing guard post-refactor or a changed function signature wreaking havoc. I wanted a proactive approach to catch these problems before they reach peer review."
-        ]
-      },
-      {
-        heading: 'The Approach',
-        subtitle: 'Giving AI agents focused jobs.',
-        paragraphs: [
-          'I harness AI to tackle what humans often miss. Instead of a blanket "review my code," I broke it down into three focused skills: Bug Hunter (for regressions and bugs), Security Auditor (for vulnerabilities), and Code Sweeper (for clean-code practices). Each skill excels in its area while referring to others for comprehensive insights.'
-        ]
-      },
-      {
-        heading: 'The Strategy',
-        subtitle: 'Scripts gather evidence. Agents make judgments.',
-        paragraphs: [
-          'I developed scripts to gather evidence, allowing the agents to make informed judgments. Using Node.js, I collect diffs that reflect only my changes and let scanners highlight potential issues like removed guards or risky patterns. The agents then analyze this information, treating initial matches as candidates rather than confirmed problems. Bug Hunter takes it a step further by interpreting acceptance criteria and generating edge cases for checks. It ranks findings to prioritize the riskiest changes first, ensuring every probable bug includes a concrete failure scenario. I maintain control over decisions, with auto-fixing turned off.'
-        ],
-        quote: 'Every probable bug needs a concrete failure scenario.'
-      },
-      {
-        heading: 'The Outcome',
-        subtitle: 'A proven, open-source review toolkit.',
-        paragraphs: [
-          "My toolkit, including Regression Inspector (the internal Bug Hunter), has proven effective. In recent projects, it scanned 339 files, identified 73 suspicious findings, and flagged 22 probable bugs before pull requests were even opened. The skills are open-source, well-tested, and built on Node.js."
-        ],
-        images: [
-          {
-            src: bugHunterReport,
-            alt: 'Sample Bug Hunter report for a feature branch, showing one probable bug with its failing scenario and fix, two suspicious findings to check, two clean areas, and one dismissed finding.',
-            caption: 'Illustrative Bug Hunter report. Example code is generic.',
-          },
-        ],
-        imagesAfterParagraph: 1
-      },
-      {
-        heading: 'The Value',
-        subtitle: 'Better code before review, not after.',
-        paragraphs: [
-          "Catching issues before they reach review means faster cycles, fewer regressions, and allowing reviewers to focus on broader architectural intent rather than nitty-gritty bugs. Plus, the toolkit is transparent; it shows its evidence, clarifies likely issues, and keeps developers accountable for their code. AI accelerates the review process while preserving human insight."
         ]
       }
     ]

@@ -2020,6 +2020,11 @@ main {
   line-height: 1.7;
 }
 
+/* Spacing between stacked intro paragraphs. */
+.case-study-page-intro:not(:last-child) {
+  margin-bottom: 1.25em;
+}
+
 .case-study-page-intro-link {
   display: flex;
   justify-content: center;
@@ -2152,8 +2157,17 @@ main {
 }
 
 /* More breathing room between sections on the code review page. */
-[data-case-study='code-quality-automation'] .case-study-page-section {
+[data-case-study='swag-scan'] .case-study-page-section {
   padding-block: 72px;
+}
+
+/* The overview is nearly square, so at full band width it runs over a
+   screen tall. Cap it and centre it in the band. */
+[data-case-study='swag-scan'] .case-study-intro-image--wide img {
+  max-width: 760px;
+  /* Light image on the dark band, so match the rounded, bordered section images. */
+  border: 1px solid var(--accent-border);
+  border-radius: 12px;
 }
 
 .case-study-page-body > .reveal:first-child .case-study-page-section {

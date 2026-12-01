@@ -256,7 +256,9 @@ export default function CaseStudyPage() {
 
           {caseStudy.intro && (
             <Reveal>
-              <p className="case-study-page-intro">{caseStudy.intro}</p>
+              {[caseStudy.intro].flat().map((paragraph, index) => (
+                <p key={index} className="case-study-page-intro">{paragraph}</p>
+              ))}
             </Reveal>
           )}
 

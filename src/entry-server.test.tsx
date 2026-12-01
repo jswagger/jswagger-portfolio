@@ -13,7 +13,7 @@ describe('case study routes', () => {
     expect(html).toContain(`data-case-study="${study.slug}"`)
     expect(html).toContain(study.title)
     study.sections.forEach((section) => expect(html).toContain(`>${section.heading}</h2>`))
-    if (study.intro) expect(html).toContain(study.intro)
+    if (study.intro) [study.intro].flat().forEach((paragraph) => expect(html).toContain(paragraph))
   })
 
   it('renders the not-found page for an unknown slug', () => {

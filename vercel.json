@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/work/code-quality-automation",
+      "destination": "/work/swag-scan",
+      "permanent": true
+    }
+  ]
+}

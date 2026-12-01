@@ -81,7 +81,7 @@ export interface CaseStudyDetail {
   heroPosition?: string
   heroPhotoLocation?: string
   partnerLogo?: 'agvance' | 'github'
-  intro?: string
+  intro?: string | string[]
   workflowVisual?: WorkflowVisualData
   stats?: StrengthStat[]
   statsCaption?: string
