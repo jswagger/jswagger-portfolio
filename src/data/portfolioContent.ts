@@ -54,7 +54,7 @@ export const experience: CompanyExperience[] = [
   {
     company: 'Software Solutions Integrated',
     dateRange: '2022 - Present',
-    jobTitle: 'Senior Software Developer',
+    jobTitle: 'Senior Software Engineer',
     highlights: [
       'Built full-stack features: engineered new React components and API endpoints using a high-velocity agentic workflow that boosted development throughput efficiency by over 50%.',
       'Led the UI Focus Group, driving a core React framework upgrade that slashed deprecated functions by over 50% while spearheading over 350 file conversions to TypeScript.',
@@ -64,8 +64,8 @@ export const experience: CompanyExperience[] = [
   },
   {
     company: 'GIS, inc.',
-    dateRange: '2018 - 2022',
-    jobTitle: 'Geospatial Software Developer',
+    dateRange: '2018 - 2021',
+    jobTitle: 'Senior Geospatial Developer / Geospatial Developer',
     highlights: [
       'Built geospatial front-end features with the ArcGIS API for JavaScript, including editing workflows and mapping interactions',
       'Developed back-end spatial processing methods and manipulated spatial data using Python',
@@ -76,7 +76,7 @@ export const experience: CompanyExperience[] = [
   {
     company: 'Lake Superior Consulting',
     dateRange: '2011 - 2018',
-    jobTitle: 'GIS Supervisor',
+    jobTitle: 'GIS Supervisor / Front End Developer / GIS/CAD Technician',
     highlights: [
       'Led a team of GIS analysts delivering geospatial data and deliverables to clients',
       'Directed front-end mapping workflows using the ArcGIS API for JavaScript',
